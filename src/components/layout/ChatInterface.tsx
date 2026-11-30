@@ -338,10 +338,15 @@ export default function ChatInterface() {
                 {msg.parts
                   ?.filter((part: any) => part.type === 'text')
                   .map((part: any) => part.text)
-                  .join('')}
+                  .join('') || (typeof msg.content === 'string' ? msg.content : '')}
               </h2>
             ) : (
               <div className="font-mono max-w-[90%] md:max-w-[85%] flex flex-col gap-3">
+                {(!msg.parts || !msg.parts.some((p: any) => p.type === 'text')) && typeof msg.content === 'string' && msg.content && (
+                  <div className="text-[14px] md:text-[15px] leading-relaxed text-muted flex flex-col gap-3">
+                    {renderFormattedAssistantText(msg.content)}
+                  </div>
+                )}
                 {msg.parts?.map((part: any, idx: number) => {
                   if (part.type === 'text') {
                     const cleanedText = part.text

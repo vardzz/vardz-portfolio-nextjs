@@ -14,37 +14,49 @@ const kbPath = path.join(process.cwd(), 'src/data/knowledge-base.md');
 const kb = fs.readFileSync(kbPath, 'utf-8');
 
 export async function POST(req: Request) {
-  const { messages } = await req.json();
+  try {
+    const { messages } = await req.json();
 
-  const getLastUserText = (inputMessages: unknown): string => {
-    if (!Array.isArray(inputMessages)) return '';
+    const normalizedMessages = (Array.isArray(messages) ? messages : []).map((msg: any) => {
+      if (!msg.parts) {
+        const text = typeof msg.content === 'string' ? msg.content : (msg.text || '');
+        return {
+          ...msg,
+          parts: [{ type: 'text', text }],
+        };
+      }
+      return msg;
+    });
 
-    for (let index = inputMessages.length - 1; index >= 0; index -= 1) {
-      const message = inputMessages[index] as {
-        role?: string;
-        content?: unknown;
-        parts?: Array<{ type?: string; text?: string }>;
-      };
+    const getLastUserText = (inputMessages: unknown): string => {
+      if (!Array.isArray(inputMessages)) return '';
 
-      if (message?.role !== 'user') continue;
+      for (let index = inputMessages.length - 1; index >= 0; index -= 1) {
+        const message = inputMessages[index] as {
+          role?: string;
+          content?: unknown;
+          parts?: Array<{ type?: string; text?: string }>;
+        };
 
-      if (typeof message.content === 'string') {
-        return message.content;
+        if (message?.role !== 'user') continue;
+
+        if (typeof message.content === 'string') {
+          return message.content;
+        }
+
+        if (Array.isArray(message.parts)) {
+          const text = message.parts
+            .filter((part) => part?.type === 'text' && typeof part.text === 'string')
+            .map((part) => part.text)
+            .join(' ')
+            .trim();
+
+          if (text) return text;
+        }
       }
 
-      if (Array.isArray(message.parts)) {
-        const text = message.parts
-          .filter((part) => part?.type === 'text' && typeof part.text === 'string')
-          .map((part) => part.text)
-          .join(' ')
-          .trim();
-
-        if (text) return text;
-      }
-    }
-
-    return '';
-  };
+      return '';
+    };
 
   const detectRoute = (input: string): '/' | '/projects' | '/experience' | '/stack' | '/certificates' | undefined => {
     const normalized = input.toLowerCase();
@@ -120,9 +132,9 @@ export async function POST(req: Request) {
   const result = streamText({
     model: google('gemini-3.5-flash-lite') as any,
     system: systemPrompt,
-    messages: await convertToModelMessages(messages.slice(-5)),
+    messages: await convertToModelMessages(normalizedMessages.slice(-5)),
     stopWhen: isStepCount(3),
-    toolChoice: forcedRoute ? { type: 'tool', toolName: 'navigateUI' } : 'auto',
+    toolChoice: 'auto',
     onError: ({ error }) => {
       const errorWithStack = error as { stack?: string; message?: string } | null | undefined;
       fs.writeFileSync(
@@ -142,5 +154,16 @@ export async function POST(req: Request) {
   });
 
   return result.toUIMessageStreamResponse();
+  } catch (error) {
+    const errorWithStack = error as { stack?: string; message?: string } | null | undefined;
+    fs.writeFileSync(
+      path.join(process.cwd(), 'src/error.log'),
+      errorWithStack?.stack || errorWithStack?.message || String(error)
+    );
+    return new Response(JSON.stringify({ error: errorWithStack?.message || 'Chat error' }), {
+      status: 500,
+      headers: { 'Content-Type': 'application/json' },
+    });
+  }
 }
 
