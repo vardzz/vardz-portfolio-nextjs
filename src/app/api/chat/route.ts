@@ -11,10 +11,10 @@ const google = createGoogleGenerativeAI({
 });
 
 const kbPath = path.join(process.cwd(), 'src/data/knowledge-base.md');
-const kb = fs.readFileSync(kbPath, 'utf-8');
 
 export async function POST(req: Request) {
   try {
+    const kb = fs.readFileSync(kbPath, 'utf-8');
     const { messages } = await req.json();
 
     const normalizedMessages = (Array.isArray(messages) ? messages : []).map((msg: any) => {
