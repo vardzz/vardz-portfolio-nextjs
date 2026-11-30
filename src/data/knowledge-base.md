@@ -287,6 +287,9 @@ A: Jericho was Technical Lead and Lead Developer, leading a 5-member remote team
 **Q: Does Jericho have experience with mobile app development?**
 A: Yes, using Flutter. His project GabaySr is a Flutter/Firebase mobile safety app for elderly Filipinos, built for the SparkFest 2026 hackathon, where he served as Lead Developer.
 
+**Q: What is Fitted, and how does it work?**
+A: Fitted (https://fitted-v1.vercel.app/) is an AI and career utility built by Jericho Varde. It bridges the gap between what candidates have done and what hiring managers need to see by turning an uploaded CV and chosen target role into a tailored, academic Harvard-style one-page resume. It is built on a deterministic 56-line budget engine that prioritizes real achievements verbatim without fabricating a single metric or skill.
+
 **Q: How can I contact Jericho or view his work?**
 A: You can reach Jericho at vardejericho@gmail.com or +63 915 463 6051, view his portfolio at vardz.dev, or connect on LinkedIn (linkedin.com/in/vardz) and GitHub (github.com/vardzz).
 
@@ -295,6 +298,7 @@ A: You can reach Jericho at vardejericho@gmail.com or +63 915 463 6051, view his
 ## 10. Glossary (for disambiguation during retrieval)
 
 - **vardz** — Jericho Varde's professional/creative alias.
+- **Fitted** — A deterministic Harvard-style one-page resume generator engineered by Jericho Varde (https://fitted-v1.vercel.app/).
 - **DEVCON Laguna** — A local chapter of DEVCON (Developers Connect), a tech community organization in the Philippines; Jericho volunteers there as Membership Data Analyst.
 - **SLM** — Small Language Model, a category of AI model smaller than large LLMs, central to Jericho's Horizon AI thesis project.
 - **SIKAPTala** — A Philippine national Computer Science & IT student competition.
