@@ -196,6 +196,14 @@ Each project below is a standalone summary — if a visitor asks about any one p
 **Category:** AI / Career & Resume Engineering
 **Live link:** https://fitted-v1.vercel.app/
 
+### Kzelyn Artillo Portfolio
+
+**What it is:** A minimalist personal portfolio and brand strategy showcase built for marketing and brand specialist Kzelyn Artillo, highlighting case studies, visual branding work, and marketing campaigns.
+**Jericho's role:** Lead Frontend Developer & UI Engineer.
+**Tech stack:** Next.js, React, Tailwind CSS, Vercel
+**Category:** Portfolio / Branding & Personal Brand
+**Live link:** https://kzelyn.vercel.app/
+
 ### GSukli (ImaGnation 2026: GCash Innovation Challenge)
 
 **What it is:** A digital micro-change solution concept designed for GCash users to digitize loose cash change in retail transactions.
