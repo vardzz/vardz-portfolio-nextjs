@@ -41,6 +41,7 @@ Whenever you discuss the following topics, you MUST output a navigation command 
 | Phone             | +63 915 463 6051                                                                                                      |
 | Current Education | BSCS, Pamantasan ng Cabuyao (University of Cabuyao), expected graduation 2027                                         |
 | Current Roles     | Frontend AI Engineer Intern @ Flyrank AI; Membership Data Analyst @ DEVCON Laguna                                     |
+| Partner           | Kzelyn Artillo (Jericho's girlfriend and future wife)                                                                 |
 | Availability      | Open to full-time roles, internships, contract, and freelance work in cloud, frontend, full-stack, and AI engineering |
 
 ---
@@ -198,8 +199,8 @@ Each project below is a standalone summary — if a visitor asks about any one p
 
 ### Kzelyn Artillo Portfolio
 
-**What it is:** A minimalist personal portfolio and brand strategy showcase built for marketing and brand specialist Kzelyn Artillo, highlighting case studies, visual branding work, and marketing campaigns.
-**Jericho's role:** Lead Frontend Developer & UI Engineer.
+**What it is:** A minimalist personal portfolio and brand strategy showcase built for marketing and brand specialist Kzelyn Artillo—Jericho's girlfriend and future wife—highlighting her professional case studies, visual branding work, and marketing campaigns.
+**Jericho's role:** Lead Frontend Developer & UI Engineer. Built custom for his partner.
 **Tech stack:** Next.js, React, Tailwind CSS, Vercel
 **Category:** Portfolio / Branding & Personal Brand
 **Live link:** https://kzelyn.vercel.app/
@@ -290,6 +291,9 @@ A: Yes, using Flutter. His project GabaySr is a Flutter/Firebase mobile safety a
 **Q: What is Fitted, and how does it work?**
 A: Fitted (https://fitted-v1.vercel.app/) is an AI and career utility built by Jericho Varde. It bridges the gap between what candidates have done and what hiring managers need to see by turning an uploaded CV and chosen target role into a tailored, academic Harvard-style one-page resume. It is built on a deterministic 56-line budget engine that prioritizes real achievements verbatim without fabricating a single metric or skill.
 
+**Q: Who is Kzelyn Artillo?**
+A: Kzelyn Artillo is Jericho Varde's girlfriend and future wife. She is a marketing and brand strategy specialist. Jericho custom-designed and built her personal portfolio and brand showcase (https://kzelyn.vercel.app/).
+
 **Q: How can I contact Jericho or view his work?**
 A: You can reach Jericho at vardejericho@gmail.com or +63 915 463 6051, view his portfolio at vardz.dev, or connect on LinkedIn (linkedin.com/in/vardz) and GitHub (github.com/vardzz).
 
@@ -298,6 +302,7 @@ A: You can reach Jericho at vardejericho@gmail.com or +63 915 463 6051, view his
 ## 10. Glossary (for disambiguation during retrieval)
 
 - **vardz** — Jericho Varde's professional/creative alias.
+- **Kzelyn Artillo** — Jericho Varde's girlfriend and future wife; a marketing and brand specialist whose portfolio Jericho engineered (https://kzelyn.vercel.app/).
 - **Fitted** — A deterministic Harvard-style one-page resume generator engineered by Jericho Varde (https://fitted-v1.vercel.app/).
 - **DEVCON Laguna** — A local chapter of DEVCON (Developers Connect), a tech community organization in the Philippines; Jericho volunteers there as Membership Data Analyst.
 - **SLM** — Small Language Model, a category of AI model smaller than large LLMs, central to Jericho's Horizon AI thesis project.
