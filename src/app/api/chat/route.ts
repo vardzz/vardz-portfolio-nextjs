@@ -1,4 +1,4 @@
-import { createGroq } from '@ai-sdk/groq';
+import { createGoogleGenerativeAI } from '@ai-sdk/google';
 import { streamText, tool, isStepCount, convertToModelMessages } from 'ai';
 import { z } from 'zod';
 import * as fs from 'fs';
@@ -6,8 +6,8 @@ import * as path from 'path';
 
 export const maxDuration = 60;
 
-const groq = createGroq({
-  apiKey: process.env.GROQ_API_KEY,
+const google = createGoogleGenerativeAI({
+  apiKey: process.env.GOOGLE_GENERATIVE_AI_API_KEY || process.env.GEMINI_API_KEY || '',
 });
 
 const kbPath = path.join(process.cwd(), 'src/data/knowledge-base.md');
@@ -118,18 +118,12 @@ export async function POST(req: Request) {
   ].join("\n");
 
   const result = streamText({
-  model: groq('openai/gpt-oss-20b'),
-  system: systemPrompt,
-  messages: await convertToModelMessages(messages.slice(-5)),
-  stopWhen: isStepCount(3),
-  toolChoice: forcedRoute ? { type: 'tool', toolName: 'navigateUI' } : 'auto',
-  providerOptions: {
-    groq: {
-      reasoningFormat: 'hidden',   // stops the "thinking" from leaking into the chat
-      reasoningEffort: 'low',      // less internal deliberation = more likely to just act
-    },
-  },
-  onError: ({ error }) => {
+    model: google('gemini-2.0-flash-lite') as any,
+    system: systemPrompt,
+    messages: await convertToModelMessages(messages.slice(-5)),
+    stopWhen: isStepCount(3),
+    toolChoice: forcedRoute ? { type: 'tool', toolName: 'navigateUI' } : 'auto',
+    onError: ({ error }) => {
       const errorWithStack = error as { stack?: string; message?: string } | null | undefined;
       fs.writeFileSync(
         path.join(process.cwd(), 'src/error.log'),
