@@ -167,7 +167,7 @@ export default function ProjectsPage() {
                     <span className="text-muted group-hover:text-accent transition-colors font-mono text-[12px]">↗</span>
                   </div>
                   <h3 className="text-[18px] font-medium tracking-[-.03em] text-text mb-[8px] group-hover:text-accent transition-colors">Fitted</h3>
-                  <p className="text-muted text-[13px] leading-[1.5]">A tailored, academic Harvard-style one-page resume builder built on a deterministic 56-line budget engine that prioritizes real achievements verbatim.</p>
+                  <p className="text-muted text-[13px] leading-[1.5]">Tailored, Harvard-style one-page resumes built on a 56-line engine.</p>
                 </a>
               </div>
             </ScrollReveal>
