@@ -156,6 +156,16 @@ export default function ProjectsPage() {
                   <h3 className="text-[18px] font-medium tracking-[-.03em] text-text mb-[8px] group-hover:text-accent transition-colors">Ghostnet AI</h3>
                   <p className="text-muted text-[13px] leading-[1.5]">An intelligent system utilizing advanced machine learning algorithms.</p>
                 </a>
+
+                {/* Fitted */}
+                <a href="https://fitted-v1.vercel.app/" target="_blank" rel="noopener noreferrer" className="group block p-[24px] border border-line rounded-[16px] bg-bg hover:border-accent/50 transition-all duration-300">
+                  <div className="flex justify-between items-start mb-[16px]">
+                    <div className="text-accent font-mono text-[10px]">AI / RESUME</div>
+                    <span className="text-muted group-hover:text-accent transition-colors font-mono text-[12px]">↗</span>
+                  </div>
+                  <h3 className="text-[18px] font-medium tracking-[-.03em] text-text mb-[8px] group-hover:text-accent transition-colors">Fitted</h3>
+                  <p className="text-muted text-[13px] leading-[1.5]">A tailored, academic Harvard-style one-page resume builder built on a deterministic 56-line budget engine that prioritizes real achievements verbatim.</p>
+                </a>
               </div>
             </ScrollReveal>
           </div>
