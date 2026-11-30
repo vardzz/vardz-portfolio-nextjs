@@ -1,13 +1,13 @@
-AI_APICallError: `reasoning_effort` is not supported with this model
-    at C:\Projects-Personal\vardz-portfolio\.next\dev\server\chunks\node_modules_@ai-sdk_provider-utils_dist_index_1afcz0a.js:3668:24
+AI_APICallError: This model models/gemini-2.0-flash-lite is no longer available. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+    at C:\Projects-Personal\vardz.dev\.next\dev\server\chunks\node_modules_@ai-sdk_187vfk-._.js:6350:24
     at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
-    at async postToApi (C:\Projects-Personal\vardz-portfolio\.next\dev\server\chunks\node_modules_@ai-sdk_provider-utils_dist_index_1afcz0a.js:3427:36)
-    at async postJsonToApi (C:\Projects-Personal\vardz-portfolio\.next\dev\server\chunks\node_modules_@ai-sdk_provider-utils_dist_index_1afcz0a.js:3388:123)
-    at async _GroqChatLanguageModel.doStream (C:\Projects-Personal\vardz-portfolio\.next\dev\server\chunks\node_modules_0zj0ymm._.js:556:54)
-    at async execute (C:\Projects-Personal\vardz-portfolio\.next\dev\server\chunks\node_modules_ai_dist_index_16zsbns.js:8231:28)
-    at async runWithTracingChannelSpan (C:\Projects-Personal\vardz-portfolio\.next\dev\server\chunks\node_modules_ai_dist_index_16zsbns.js:4312:16)
-    at async executeLanguageModelCall (C:\Projects-Personal\vardz-portfolio\.next\dev\server\chunks\node_modules_ai_dist_index_16zsbns.js:4489:20)
-    at async streamLanguageModelCall (C:\Projects-Personal\vardz-portfolio\.next\dev\server\chunks\node_modules_ai_dist_index_16zsbns.js:8229:64)
-    at async retryWithExponentialBackoffInternal (C:\Projects-Personal\vardz-portfolio\.next\dev\server\chunks\node_modules_@ai-sdk_provider-utils_dist_index_1afcz0a.js:3585:16)
-    at async streamStep (C:\Projects-Personal\vardz-portfolio\.next\dev\server\chunks\node_modules_ai_dist_index_16zsbns.js:9479:80)
-    at async C:\Projects-Personal\vardz-portfolio\.next\dev\server\chunks\node_modules_ai_dist_index_16zsbns.js:9813:13
+    at async postToApi (C:\Projects-Personal\vardz.dev\.next\dev\server\chunks\node_modules_@ai-sdk_187vfk-._.js:5725:36)
+    at async postJsonToApi (C:\Projects-Personal\vardz.dev\.next\dev\server\chunks\node_modules_@ai-sdk_187vfk-._.js:5686:125)
+    at async GoogleLanguageModel.doStream (C:\Projects-Personal\vardz.dev\.next\dev\server\chunks\node_modules_@ai-sdk_google_dist_index_0mak086.js:4300:59)
+    at async execute (C:\Projects-Personal\vardz.dev\.next\dev\server\chunks\node_modules_ai_dist_index_16zsbns.js:8231:28)
+    at async runWithTracingChannelSpan (C:\Projects-Personal\vardz.dev\.next\dev\server\chunks\node_modules_ai_dist_index_16zsbns.js:4312:16)
+    at async executeLanguageModelCall (C:\Projects-Personal\vardz.dev\.next\dev\server\chunks\node_modules_ai_dist_index_16zsbns.js:4489:20)
+    at async streamLanguageModelCall (C:\Projects-Personal\vardz.dev\.next\dev\server\chunks\node_modules_ai_dist_index_16zsbns.js:8229:64)
+    at async retryWithExponentialBackoffInternal (C:\Projects-Personal\vardz.dev\.next\dev\server\chunks\node_modules_@ai-sdk_187vfk-._.js:11108:16)
+    at async streamStep (C:\Projects-Personal\vardz.dev\.next\dev\server\chunks\node_modules_ai_dist_index_16zsbns.js:9479:80)
+    at async C:\Projects-Personal\vardz.dev\.next\dev\server\chunks\node_modules_ai_dist_index_16zsbns.js:9813:13
