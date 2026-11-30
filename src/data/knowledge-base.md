@@ -187,6 +187,15 @@ Each project below is a standalone summary — if a visitor asks about any one p
 **Category:** Health-Tech Progressive Web App (PWA)
 **Live link:** https://dentara.vercel.app/
 
+### Fitted
+
+**What it is:** Fitted bridges the gap between what candidates have accomplished and what hiring managers need to see. Users upload their CV, select their target role, and receive a tailored, academic Harvard-style one-page resume. It is built on a deterministic 56-line budget engine that prioritizes real achievements verbatim without fabricating a single metric or skill.
+**Jericho's role:** Creator & Full-Stack Engineer. Architected the deterministic line-budgeting layout engine, role-matching prompt algorithms, and responsive web interface.
+**Notable detail:** Uses a deterministic 56-line budget engine to guarantee an exact, elegant single-page fit without hallucinating skills or inflating bullet points.
+**Tech stack:** Next.js, TypeScript, Tailwind CSS, Vercel, deterministic layout engine
+**Category:** AI / Career & Resume Engineering
+**Live link:** https://fitted-v1.vercel.app/
+
 ### GSukli (ImaGnation 2026: GCash Innovation Challenge)
 
 **What it is:** A digital micro-change solution concept designed for GCash users to digitize loose cash change in retail transactions.
