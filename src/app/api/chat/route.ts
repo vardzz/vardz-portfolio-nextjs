@@ -118,7 +118,7 @@ export async function POST(req: Request) {
   ].join("\n");
 
   const result = streamText({
-    model: google('gemini-2.0-flash-lite') as any,
+    model: google('gemini-3.5-flash-lite') as any,
     system: systemPrompt,
     messages: await convertToModelMessages(messages.slice(-5)),
     stopWhen: isStepCount(3),
